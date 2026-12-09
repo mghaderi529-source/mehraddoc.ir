@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>مهراد داک | مشاوره دیجیتال‌سازی اسناد و مدارک</title>
+<meta name="claude:search" content="صفحه فرود فارسی برای خدمات مشاوره دیجیتال‌سازی اسناد و مدارک. شامل معرفی خدمات، مراحل کار، مزایا و فرم تماس. طراحی ساده و مدرن با رنگ آبی و سبز، راست‌چین. مشابه سایت‌های شرکتی و مشاوره‌ای.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{
+  --bg:#f6f8fb;--surface:#ffffff;--text:#14213d;--muted:#5b6678;--primary:#1f6feb;--accent:#12b886;--border:#e3e8ef;--hero:#0f2547;--hero-text:#ffffff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0d1420;--surface:#162032;--text:#e8edf5;--muted:#9aa8bd;--primary:#5b9dff;--accent:#3ddc97;--border:#25324a;--hero:#0a1730;--hero-text:#ffffff;color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#0d1420;--surface:#162032;--text:#e8edf5;--muted:#9aa8bd;--primary:#5b9dff;--accent:#3ddc97;--border:#25324a;--hero:#0a1730;--hero-text:#ffffff;color-scheme:dark;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.9}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:1.1rem}
+.logo span{color:var(--accent)}
+nav a{color:inherit;text-decoration:none;margin-inline-start:18px;font-size:.92rem;opacity:.9}
+.hero{background:var(--hero);color:var(--hero-text)}
+.hero-in{padding:56px 0 72px;text-align:center}
+.hero h1{font-size:clamp(1.7rem,5vw,2.8rem);margin:0 0 14px;line-height:1.5;font-weight:800}
+.hero p{max-width:620px;margin:0 auto 28px;opacity:.88}
+.btn{display:inline-block;background:var(--accent);color:#04251a;padding:13px 28px;border-radius:12px;text-decoration:none;font-weight:700;border:0;font-family:inherit;font-size:1rem;cursor:pointer}
+section{padding:56px 0}
+h2{font-size:1.6rem;margin:0 0 8px;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px}
+.card .ic{font-size:1.8rem}
+.card h3{margin:8px 0 4px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{display:flex;gap:16px;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:38px;height:38px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.step h3{margin:0;font-size:1rem}
+.step p{margin:2px 0 0;color:var(--muted);font-size:.92rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;text-align:center}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px}
+.stat b{display:block;font-size:1.7rem;color:var(--primary)}
+.stat span{color:var(--muted);font-size:.9rem}
+form{max-width:520px;margin:auto;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:24px;display:grid;gap:12px}
+label{font-size:.9rem;font-weight:600}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font-family:inherit;font-size:.95rem}
+textarea{min-height:90px;resize:vertical}
+#msg{text-align:center;color:var(--accent);font-weight:600;min-height:1.5em}
+details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--muted);font-size:.93rem}
+footer{text-align:center;color:var(--muted);padding:28px 0;font-size:.85rem;border-top:1px solid var(--border)}
+@media(max-width:600px){nav{display:none}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="wrap">
+    <header>
+      <div class="logo">مهراد <span>داک</span></div>
+      <nav><a href="#services">خدمات</a><a href="#process">مراحل کار</a><a href="#contact">تماس</a><a href="https://www.aparat.com/mohammadghaderi_Dijitalcontent" target="_blank" rel="noopener">آپارات</a><a href="tel:09233494489" dir="ltr">۰۹۲۳۳۴۹۴۴۸۹</a></nav>
+    </header>
+    <div class="hero-in">
+      <h1>اسناد کاغذی‌تان را به یک آرشیو هوشمند تبدیل کنید</h1>
+      <p>مشاوره تخصصی برای دیجیتال‌سازی، سازمان‌دهی و نگهداری امن اسناد و مدارک سازمان‌ها، شرکت‌ها و دفاتر.</p>
+      <a class="btn" href="#contact">دریافت مشاوره رایگان</a>
+    </div>
+  </div>
+</div>
+
+<section id="services"><div class="wrap">
+  <h2>خدمات ما</h2>
+  <p class="sub">از ارزیابی وضعیت فعلی تا راه‌اندازی کامل آرشیو دیجیتال</p>
+  <div class="grid">
+    <div class="card"><div class="ic">🔍</div><h3>ارزیابی و نیازسنجی</h3><p>بررسی حجم و نوع اسناد و تعیین بهترین مسیر دیجیتال‌سازی.</p></div>
+    <div class="card"><div class="ic">🗂️</div><h3>طبقه‌بندی و نام‌گذاری</h3><p>طراحی ساختار پوشه‌ها و متادیتا برای پیدا کردن سریع هر سند.</p></div>
+    <div class="card"><div class="ic">🖨️</div><h3>اسکن و OCR</h3><p>انتخاب تجهیزات و روش اسکن و تبدیل متن به قابل جست‌وجو.</p></div>
+    <div class="card"><div class="ic">🔐</div><h3>امنیت و پشتیبان‌گیری</h3><p>سطح دسترسی، رمزنگاری و برنامه نسخه پشتیبان.</p></div>
+    <div class="card"><div class="ic">⚙️</div><h3>انتخاب نرم‌افزار</h3><p>مشاوره برای سیستم مدیریت اسناد (DMS) متناسب با بودجه شما.</p></div>
+    <div class="card"><div class="ic">🎓</div><h3>آموزش تیم</h3><p>آموزش کارکنان برای استفاده درست و ماندگار از آرشیو جدید.</p></div>
+  </div>
+</div></section>
+
+<section id="benefits" style="padding-top:0"><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>⚡</b><span>پیدا کردن هر سند در چند ثانیه</span></div>
+    <div class="stat"><b>📦</b><span>کاهش فضا و هزینه نگهداری کاغذ</span></div>
+    <div class="stat"><b>🔒</b><span>دسترسی امن و کنترل‌شده از هر مکان</span></div>
+  </div>
+</div></section>
+
+<section id="process" style="padding-top:0"><div class="wrap">
+  <h2>مراحل همکاری</h2>
+  <p class="sub">یک مسیر شفاف و قدم‌به‌قدم</p>
+  <div class="steps">
+    <div class="step"><div><h3>جلسه اولیه</h3><p>درباره نیازها، حجم اسناد و اهداف شما صحبت می‌کنیم.</p></div></div>
+    <div class="step"><div><h3>تحلیل و طراحی طرح</h3><p>طرح اجرایی، زمان‌بندی و برآورد هزینه ارائه می‌شود.</p></div></div>
+    <div class="step"><div><h3>اجرا و نظارت</h3><p>بر اسکن، ایندکس‌گذاری و راه‌اندازی سیستم نظارت می‌کنیم.</p></div></div>
+    <div class="step"><div><h3>تحویل و پشتیبانی</h3><p>آموزش تیم و پشتیبانی پس از تحویل پروژه.</p></div></div>
+  </div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap" style="max-width:720px">
+  <h2>سوالات متداول</h2>
+  <p class="sub">پاسخ چند پرسش رایج درباره دیجیتال‌سازی اسناد</p>
+  <details><summary>دیجیتال‌سازی اسناد از کجا شروع می‌شود؟</summary><p>از ارزیابی اسناد موجود: نوع، حجم، اهمیت و دفعات استفاده. بر اساس آن، اولویت‌بندی و طرح اجرایی تهیه می‌شود.</p></details>
+  <details><summary>آیا اسناد اصلی بعد از اسکن باید نگهداری شوند؟</summary><p>این موضوع به نوع سند و الزامات قانونی سازمان شما بستگی دارد. در جلسه مشاوره، برای هر دسته از اسناد تکلیف روشن می‌شود.</p></details>
+  <details><summary>اطلاعات اسناد چگونه امن می‌ماند؟</summary><p>با تعریف سطح دسترسی برای هر کاربر، رمزگذاری و برنامه منظم پشتیبان‌گیری.</p></details>
+  <details><summary>برای شرکت یا دفتر کوچک هم مناسب است؟</summary><p>بله. راهکار متناسب با حجم و بودجه شما پیشنهاد می‌شود، از یک آرشیو ساده تا سیستم مدیریت اسناد کامل.</p></details>
+  <details><summary>هزینه مشاوره چقدر است؟</summary><p>جلسه اولیه رایگان است. برای اطلاع از جزئیات، تماس بگیرید.</p></details>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+  <h2>درخواست مشاوره</h2>
+  <p class="sub">فرم را پر کنید یا مستقیم با مدیریت، آقای محمد قادری، تماس بگیرید</p>
+  <p style="text-align:center;margin:0 0 24px"><a class="btn" href="tel:09233494489" dir="ltr">📞 ۰۹۲۳۳۴۹۴۴۸۹</a> <a class="btn" style="background:var(--primary);color:#fff" href="https://www.aparat.com/mohammadghaderi_Dijitalcontent" target="_blank" rel="noopener">🎬 کانال آپارات</a></p>
+  <form id="f">
+    <div><label for="n">نام و نام خانوادگی</label><input id="n" required></div>
+    <div><label for="p">شماره تماس</label><input id="p" type="tel" dir="ltr" required></div>
+    <div><label for="t">حجم تقریبی اسناد</label>
+      <select id="t"><option>کمتر از ۱۰ هزار برگ</option><option>۱۰ تا ۱۰۰ هزار برگ</option><option>بیش از ۱۰۰ هزار برگ</option><option>نمی‌دانم</option></select></div>
+    <div><label for="m">توضیحات</label><textarea id="m"></textarea></div>
+    <button class="btn" type="button" id="send">ارسال درخواست</button>
+    <div id="msg"></div>
+  </form>
+</div></section>
+
+<footer>© مهراد داک — مشاوره دیجیتال‌سازی اسناد و مدارک<br>مدیریت: محمد قادری | <a href="https://www.aparat.com/mohammadghaderi_Dijitalcontent" target="_blank" rel="noopener" style="color:inherit">کانال آپارات</a> | تلفن: <a href="tel:09233494489" dir="ltr" style="color:inherit">۰۹۲۳۳۴۹۴۴۸۹</a></footer>
+
+<script>
+document.getElementById('send').addEventListener('click',function(){
+  var n=document.getElementById('n').value.trim(),p=document.getElementById('p').value.trim();
+  var msg=document.getElementById('msg');
+  if(!n||!p){msg.style.color='#e5484d';msg.textContent='لطفاً نام و شماره تماس را وارد کنید.';return;}
+  var t=document.getElementById('t').value,m=document.getElementById('m').value.trim();
+  var body='سلام، من '+n+' هستم. شماره تماس: '+p+'. حجم اسناد: '+t+(m?'. توضیحات: '+m:'')+'. درخواست مشاوره دارم.';
+  msg.style.color='';msg.textContent='برنامه پیامک باز می‌شود؛ پیام را ارسال کنید. (یا مستقیم تماس بگیرید: ۰۹۲۳۳۴۹۴۴۸۹)';
+  window.location.href='sms:09233494489?body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
